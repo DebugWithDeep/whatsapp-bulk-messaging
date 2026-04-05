@@ -1,0 +1,139 @@
+/* Page Animation */
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    margin:0;
+    animation: pageFade 1s ease;
+}
+
+@keyframes pageFade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* Container Animation */
+.container{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+    width:480px;
+    text-align:center;
+    animation: floatUp 0.6s ease;
+}
+
+@keyframes floatUp{
+    from{
+        opacity:0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+/* Upload Box Hover */
+.upload-box{
+    border:2px dashed #ccc;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+    transition: all 0.3s ease;
+}
+
+.upload-box:hover{
+    border-color:#25D366;
+    background:#f9fffb;
+    transform: scale(1.02);
+}
+
+/* Input Focus Animation */
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:6px;
+    border:1px solid #ddd;
+    transition: 0.3s;
+}
+
+input:focus{
+    border-color:#25D366;
+    box-shadow:0 0 8px rgba(37,211,102,0.4);
+    outline:none;
+}
+
+/* Button Animation */
+button{
+    background:#25D366;
+    border:none;
+    padding:12px 20px;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+    width:100%;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background:#1ebe5d;
+    transform: scale(1.05);
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
+/* Table Animation */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+table th{
+    background:#25D366;
+    color:white;
+    padding:10px;
+}
+
+table td{
+    padding:10px;
+    border:1px solid #eee;
+    transition:0.2s;
+}
+
+table tr:hover td{
+    background:#f1fff6;
+}
+
+/* Badge Animation */
+.badge{
+    display:inline-block;
+    background:#e6fff2;
+    color:#128C7E;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+    margin:5px;
+    animation: popIn 0.5s ease;
+}
+
+@keyframes popIn{
+    from{
+        transform: scale(0);
+        opacity:0;
+    }
+    to{
+        transform: scale(1);
+        opacity:1;
+    }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WhatsApp Bulk Sender</title>
+    <link rel="stylesheet" href="/static/style.css?v=2">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>📲 WhatsApp Bulk Sender</h2>
+<p class="subtitle">Send messages in bulk using Excel or Google Sheets</p>
+
+<form action="/send" method="post" enctype="multipart/form-data">
+
+<div class="upload-box">
+    <p>📂 Upload Excel / CSV</p>
+    <input type="file" name="file">
+</div>
+
+<p><b>OR</b></p>
+
+<input type="text" name="sheet_link" placeholder="🔗 Paste Google Sheet link">
+
+<button type="submit">🚀 Send Messages</button>
+
+</form>
+
+<hr>
+
+<h3>📊 Excel Format Guide</h3>
+
+<div>
+    <span class="badge">name</span>
+    <span class="badge">phone</span>
+    <span class="badge">message</span>
+</div>
+
+<table>
+    <tr>
+        <th>name</th>
+        <th>phone</th>
+        <th>message</th>
+    </tr>
+    <tr>
+        <td>Rahul</td>
+        <td>9876543210</td>
+        <td>Your order is ready</td>
+    </tr>
+    <tr>
+        <td>Aman</td>
+        <td>9123456780</td>
+        <td>Welcome to our service</td>
+    </tr>
+</table>
+
+<div class="rules">
+    <p>✅ Use correct column names</p>
+    <p>📱 Phone must be valid</p>
+    <p>⚡ Avoid sending too fast</p>
+    <p>📄 Supported: .xlsx / .csv</p>
+</div>
+
+</div>
+
+</body>
+</html>
